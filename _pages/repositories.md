@@ -3,7 +3,7 @@ layout: page
 permalink: /repositories/
 title: repositories
 description: Last updated December 2026
-nav: true
+nav: false
 nav_order: 4
 ---
 - [GitHub profile](https://github.com/smheflin)
