@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: __PhD Candidate.__ University of Washington. smheflin@uw.edu 
+subtitle:  <strong>PhD Candidate.</strong> University of Washington. smheflin@uw.edu 
 
 profile:
   align: right
@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>Atmospheric-Geophysics (ATG) Building</p>
     <p>3920 Okanogan Ln NE</p>
-    <p>Seattle, WA 98195 
+    <p>Seattle, WA 98195</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
