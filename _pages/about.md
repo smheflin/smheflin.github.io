@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Graduate Student</a>. University of Washington. smheflin@uw.edu 
+subtitle: PhD Candidate. University of Washington. smheflin@uw.edu 
 
 profile:
   align: right
