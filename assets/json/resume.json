@@ -94,18 +94,18 @@
   "awards": [
     {
       "title": "Distinguished Graduate Student Services Award",
-      "date": "2024",
-      "awarder": ""
+      "date": "2024, 2026",
+      "awarder": "University of Washigton, Department of Atmospheric and Climate Science"
     },
     {
       "title": "James Holton Endowed Graduate Support Fund",
       "date": "2023",
-      "awarder": ""
+      "awarder": "University of Washigton, Department of Atmospheric and Climate Science"
     },
     {
       "title": "Lorraine and Dennis Hartmann Endowed Fellowship",
       "date": "2023",
-      "awarder": ""
+      "awarder": "University of Washigton, Department of Atmospheric and Climate Science"
     },
     {
       "title": "College of Science Outstanding Undergraduate Research Award",
@@ -120,12 +120,12 @@
     {
       "title": "Donald R. Davis Undergraduate Distinction Award",
       "date": "2022",
-      "awarder": "University of Arizona"
+      "awarder": "University of Arizona, Department of Hydrology and Atmospheric Science"
     },
     {
       "title": "Galileo Circle Scholarship Award",
       "date": "2021",
-      "awarder": "University of Arizona"
+      "awarder": "University of Arizona, College of Science"
     },
     {
       "title": "Academic Year Academic Distinction (Dean's List), 2019-2022",
@@ -144,6 +144,7 @@
       "organization": "Program on Climate Change Graduate Student Steering Committee",
       "position": "Member",
       "startDate": "2023-09-01"
+      "endDate": "2026-05-01"
     },
     {
       "organization": "Atmospheric and Climate Science Outreach Program",
