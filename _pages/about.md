@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: **PhD Candidate.** University of Washington. smheflin@uw.edu 
+subtitle: __PhD Candidate.__ University of Washington. smheflin@uw.edu 
 
 profile:
   align: right
