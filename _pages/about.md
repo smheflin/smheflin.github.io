@@ -6,7 +6,7 @@ subtitle: <a href='#'>Graduate Student</a>. University of Washington. smheflin@u
 
 profile:
   align: right
-  image: Stella_Heflin.jpg
+  image: Stella_Heflin.png
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Atmospheric-Geophysics (ATG) Building</p>
