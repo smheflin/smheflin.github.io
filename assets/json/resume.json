@@ -26,7 +26,7 @@
       "institution": "University of Arizona Honors College",
       "location": "Tucson, AZ",
       "area": "Hydrology & Atmospheric Sciences; Applied Physics (Minor in Mathematics)",
-      "studyType": "B.S. with Honors (two degrees)",
+      "studyType": "B.S. with Honors",
       "endDate": "2023-05-01",
       "score": "3.886"
     }
@@ -79,7 +79,7 @@
       "summary": "Advisors: Dr. Lucas Harris and Dr. Kun Gao"
     }
   ],
-  "projects": [
+  "selected conference presentations": [
     {
       "name": "Building Community and Belonging in Graduate Climate Research: Lessons from the Graduate Climate Conference (GCC)",
       "summary": "AGU25 presentation. S. Heflin, J. Rotondo, S. Gale, A. Chang, C. Draeger, F. Stemmer, C. Dean, A. Schefler, Z. Meng, A. Rajeev.",
