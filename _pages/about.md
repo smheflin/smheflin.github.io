@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>Atmospheric-Geophysics (ATG) Building</p>
     <p>3920 Okanogan Ln NE</p>
-    <p>Seattle, WA 98195 >
+    <p>Seattle, WA 98195 
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
