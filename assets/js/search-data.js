@@ -434,9 +434,9 @@ ninja.data = [{
           description: "an other project with a background image and giscus comments",
           section: "Projects",handler: () => {
               window.location.href = "/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
+            },},{id: "projects-weather-and-climate-livestream",
+          title: 'weather and climate livestream',
+          description: "a non-partisan event that aims to connect the American public with the climate and weather science community.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
             },},{
