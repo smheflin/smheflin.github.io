@@ -3,7 +3,7 @@ layout: page
 title: weather and climate livestream
 description: a non-partisan event that aims to connect the American public with the climate and weather science community.
 redirect: https://wclivestream.com/
-img: assets/img/logo.png
+img: assets/img/logo (1).png
 importance: 1
 category: organizing
 ---
