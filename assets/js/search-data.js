@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "Publications in reverse chronological order. Last updated December 2026.",
+          description: "Publications in reverse chronological order. Last updated December 2026. [Google Scholar](https://scholar.google.com/citations?user=_tEowHsAAAAJ&amp;hl=en)",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
