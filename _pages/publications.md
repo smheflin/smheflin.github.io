@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Publications in reverse chronological order. Last updated December 2026. 
+description: Publications in reverse chronological order. Last updated December 2026. [Google Scholar](https://scholar.google.com/citations?user=_tEowHsAAAAJ&hl=en)
 nav: true
 nav_order: 2
 ---
