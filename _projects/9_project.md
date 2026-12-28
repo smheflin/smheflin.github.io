@@ -5,7 +5,7 @@ description: a non-partisan event that aims to connect the American public with 
 redirect: https://wclivestream.com/
 img: assets/img/logo (1).png
 importance: 1
-category: organizing
+category: service
 ---
 
 Every project has a beautiful feature showcase page.
