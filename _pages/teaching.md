@@ -6,6 +6,12 @@ description: Last updated December 2026
 nav: true
 nav_order: 6
 ---
+__Experience__
+
+I have actively sought out two teaching focused courses (CENV 555 and BIOL 505) during my time in graduate school at the University of Washington, and have the following teaching experience: 
+- Predoctoral Instructor, ATMS 493: Pacific Northwest Climate Change Impacts (Winter 2027) 
+- Graduate Teaching Assistant, ATMS 100: Climate, Justice, and Energy Solutions (Winter 2025)
+- Volunteer, Atmospheric and Climate Science K-12 Outreach (2023 - 2025) 
 
 __Teaching Philosophy__
 
@@ -15,9 +21,3 @@ In weather and climate science, each person’s connection to the place they’r
 - An effective instructor is someone who is communicative, flexible and able to adapt their lesson plan to student needs.
 - Climate science should be grounded in material that connects to real world experiences.
 
-__Experience__
-
-I have actively sought out two teaching focused courses (CENV 555 and BIOL 505) during my time in graduate school at the University of Washington, and have the following experience: 
-- Predoctoral Instructor, ATMS 493: Pacific Northwest Climate Change Impacts (Winter 2027) 
-- Graduate Teaching Assistant, ATMS 100: Climate, Justice, and Energy Solutions (Winter 2025)
-- Volunteer, Atmospheric and Climate Science K-12 Outreach (2023 - 2025) 
