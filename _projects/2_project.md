@@ -22,8 +22,27 @@ __Research Questions__
 3. Can the co-located atmospheric conditions in reanalysis datasets accurately depict the real-world environments associated with individual observed MCSs (e.g. Is the existing method for studying MCS near-storm environments valid?)
 
 __Results__
-- Results show substantial differences in the ERA5 near-storm environments at convection initiation between ERA5 and IMERG MCS datasets.
-- IMERG MCSs with ERA5 environment data produce results closer to those from storm-resolving models and satellite observations. 
+- Results show substantial differences in the ERA5 near-storm environments at convection initiation between ERA5 and IMERG MCS datasets, which often do not spatiotemporally overlap.
+
+ <div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/Figure1.png" title="example image" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+     a) Gray dots show the initiation location of tropical MCSs (20˚S - 20˚N) matched between ERA5 and IMERGv7 within 1˚ and 2 hours during 2007-2020. Legend indicates the number of tracks in the dataset and percent of total. Color shading shows the annual MCS count from IMERGv7 (# per year per 1° x 1° grid cell). b) Bar plots showing the count of MCSs for 2007-2020 that initiate within 2 hours and a given distance over land (pink) and ocean (green). The right axis shows the count in percent of total IMERG MCS tracks. c) Mean distance (lines) between MCS centroids in ERA5 and IMERGv7, over land (pink) and ocean (green) plotted with respect to MCS initiation time. Shading indicates interquartile range. 
+</div>
+
+- IMERG MCSs with ERA5 environment data produce results closer to those from storm-resolving models and satellite observations.
+ <div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/Figure3.png" title="example image" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    Mean a) Precipitable water, b) 850 hPa specific humidity, c) 850 hPa omega, d) 850 hPa relative humidity, e) 500 hPa specific humidity, and f) 500 hPa omega, averaged over a 200 km radius from the centroid of MCSs tracked in 2020 and plotted with respect to MCS initiation time for each of the datasets shown in the legend (numbers are counts). Mean g) rain rate, h) rain area, and i) rainfall volume in a 625 x 625 km ‘domain’ following MCS tracks in each of the datasets listed in the legend. Data is for the year 2020 and for tropical oceans only, and the ‘ordinary’ lifecycle filter following Paccini et al. (in prep) is used. Markers indicate time resolution of DYAMOND data. 
+</div>
+  
 - Data-assimilation-related biases in ERA5 degrade the consistency between ERA5 MCSs and their near-storm environments. 
 
 
