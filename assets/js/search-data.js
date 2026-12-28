@@ -409,9 +409,9 @@ ninja.data = [{
           description: "side project",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
+            },},{id: "projects-sub-seasonal-predictability-of-mcss-over-conus",
+          title: 'sub-seasonal predictability of MCSs over CONUS',
+          description: "third chapter of dissertation",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project/";
             },},{id: "projects-project-5",
