@@ -1,10 +1,9 @@
 ---
 layout: page
-title: project 3 with very long name
-description: a project that redirects to another website
-img: assets/img/7.jpg
-redirect: https://unsplash.com
-importance: 3
+title: pnw MCS case study
+description: side project
+img: assets/img/figure12_hazards.png
+importance: 4
 category: work
 ---
 
