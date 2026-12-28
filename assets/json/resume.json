@@ -12,13 +12,14 @@
       "location": "Seattle, WA",
       "area": "Atmospheric and Climate Sciences",
       "studyType": "Ph.D. (candidate since May 2026, expected June 2028)",
-      "endDate": "2028-06-01"
+      "startDate": "2025-06-01",
     },
     {
       "institution": "University of Washington",
       "location": "Seattle, WA",
       "area": "Atmospheric Science",
       "studyType": "M.S.",
+      "startDate": "2023-09-01",
       "endDate": "2025-06-01",
       "score": "3.94"
     },
@@ -27,6 +28,7 @@
       "location": "Tucson, AZ",
       "area": "Hydrology & Atmospheric Sciences; Applied Physics (Minor in Mathematics)",
       "studyType": "B.S. with Honors",
+      "startDate": "2019-08-01",
       "endDate": "2023-05-01",
       "score": "3.886"
     }
