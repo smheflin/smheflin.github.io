@@ -5,6 +5,7 @@ description: undergraduate internship at NOAA PSL
 img: assets/img/reflectivity.jpg
 importance: 3
 category: previous work
+related_publications: true
 ---
 
 This project has been published {% cite heflin2024x %} and was conducted as part of the [SPLASH](https://psl.noaa.gov/splash/) field campaign and as the NOAA EPP/MSI Internship Program. 
