@@ -411,7 +411,7 @@ ninja.data = [{
               window.location.href = "/projects/3_project/";
             },},{id: "projects-sub-seasonal-predictability-of-mcss-over-conus",
           title: 'sub-seasonal predictability of MCSs over CONUS',
-          description: "third chapter of dissertation",
+          description: "third chapter of dissertation work",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project/";
             },},{id: "projects-project-5",
