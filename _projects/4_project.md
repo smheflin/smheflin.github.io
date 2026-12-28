@@ -1,10 +1,10 @@
 ---
 layout: page
-title: project 4
-description: another without an image
-img:
+title: sub-seasonal predictability of MCSs over CONUS
+description: third chapter of dissertation
+img: 
 importance: 3
-category: fun
+category: work
 ---
 
 Every project has a beautiful feature showcase page.
