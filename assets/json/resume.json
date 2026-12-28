@@ -2,7 +2,7 @@
   "basics": {
     "name": "Stella M. Heflin",
     "label": "Ph.D. Candidate, Atmospheric and Climate Science",
-    "email": "smheflin@uw.edu",
+    "email": "smheflin@uw.edu"
   },
   "education": [
     {
@@ -97,17 +97,17 @@
     {
       "title": "Distinguished Graduate Student Services Award",
       "date": "2024, 2026",
-      "awarder": "University of Washigton, Department of Atmospheric and Climate Science"
+      "awarder": "University of Washington, Department of Atmospheric and Climate Science"
     },
     {
       "title": "James Holton Endowed Graduate Support Fund",
       "date": "2023",
-      "awarder": "University of Washigton, Department of Atmospheric and Climate Science"
+      "awarder": "University of Washington, Department of Atmospheric and Climate Science"
     },
     {
       "title": "Lorraine and Dennis Hartmann Endowed Fellowship",
       "date": "2023",
-      "awarder": "University of Washigton, Department of Atmospheric and Climate Science"
+      "awarder": "University of Washington, Department of Atmospheric and Climate Science"
     },
     {
       "title": "College of Science Outstanding Undergraduate Research Award",
@@ -179,7 +179,7 @@
       "endDate": "2021-05-01"
     },
     {
-      "organization": "La Dia del Agua y La Atmósfera Conference",
+      "organization": "El Dia del Agua y La Atmósfera Conference",
       "position": "Organizing Committee Member",
       "startDate": "2022-05-01",
       "endDate": "2022-05-01"
