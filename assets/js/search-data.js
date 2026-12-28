@@ -401,7 +401,7 @@ ninja.data = [{
               window.location.href = "/projects/1_project/";
             },},{id: "projects-contrasting-the-environmental-conditions-of-tropical-mcss",
           title: 'Contrasting the Environmental Conditions of Tropical MCSs',
-          description: "Second chapter of dissertation work",
+          description: "second chapter of dissertation work",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
             },},{id: "projects-pnw-mcs-case-study",
