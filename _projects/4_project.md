@@ -2,7 +2,7 @@
 layout: page
 title: sub-seasonal predictability of MCSs over CONUS
 description: third chapter of dissertation
-img: 
+img: assets/img/compound_mjo_figure_updated.png
 importance: 3
 category: work
 ---
