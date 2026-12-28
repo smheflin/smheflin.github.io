@@ -415,7 +415,7 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project/";
             },},{id: "projects-radar-and-surface-based-observations-of-cold-season-precipitation",
-          title: 'radar and surface-based observations of cold-season precipitation',
+          title: 'Radar and Surface-based Observations of Cold-season Precipitation',
           description: "undergraduate internship at NOAA PSL",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project/";
@@ -425,7 +425,7 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_project/";
             },},{id: "projects-union-steward-with-uaw-4121",
-          title: 'union steward with UAW 4121',
+          title: 'Union Steward with UAW 4121',
           description: "the union of Academic Student Employees, Postdocs &amp; Research Staff at the University of Washington",
           section: "Projects",handler: () => {
               window.location.href = "/projects/8_project/";
