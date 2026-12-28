@@ -430,7 +430,7 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/8_project/";
             },},{id: "projects-weather-and-climate-livestream",
-          title: 'weather and climate livestream',
+          title: 'Weather and Climate Livestream',
           description: "a non-partisan event that aims to connect the American public with the climate and weather science community.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
