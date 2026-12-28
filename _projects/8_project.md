@@ -1,6 +1,6 @@
 ---
 layout: page
-title: union steward with UAW 4121 
+title: Union Steward with UAW 4121 
 description: the union of Academic Student Employees, Postdocs & Research Staff at the University of Washington
 redirect: https://uaw4121.org/
 img: assets/img/UAW_REGION_6.jpg
