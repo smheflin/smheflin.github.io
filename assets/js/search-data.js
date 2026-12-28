@@ -405,7 +405,7 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
             },},{id: "projects-pnw-mcs-case-study",
-          title: 'PNW MCS Case Study',
+          title: 'pnw MCS case study',
           description: "side project",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
