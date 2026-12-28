@@ -6,8 +6,8 @@ subtitle:  <strong>PhD Candidate.</strong> University of Washington. smheflin@uw
 
 profile:
   align: right
-  image: Stella_Heflin.png
-  image_circular: false # crops the image to make it circular
+  image: DSC_5543.jpeg
+  image_circular: true # crops the image to make it circular
   more_info: >
     <p>Atmospheric-Geophysics (ATG) Building</p>
     <p>3920 Okanogan Ln NE</p>
