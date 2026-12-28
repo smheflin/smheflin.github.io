@@ -1,6 +1,6 @@
 ---
 layout: page
-title: pnw MCS case study
+title: PNW MCS Case Study
 description: side project
 img: assets/img/figure12_hazards.png
 importance: 4
