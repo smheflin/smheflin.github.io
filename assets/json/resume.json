@@ -8,14 +8,14 @@
     {
       "institution": "University of Washington",
       "location": "Seattle, WA",
-      "area": "Atmospheric and Climate Sciences",
-      "studyType": "Ph.D. (candidate since May 2026, expected June 2028)",
+      "area": "Atmospheric and Climate Science",
+      "studyType": "Ph.D. Candidate since May 2026, Ph.D. expected June 2028)",
       "startDate": "2025-06-01"
     },
     {
       "institution": "University of Washington",
       "location": "Seattle, WA",
-      "area": "Atmospheric Science",
+      "area": "Atmospheric and Climate Science",
       "studyType": "M.S.",
       "startDate": "2023-09-01",
       "endDate": "2025-06-01",
@@ -24,7 +24,7 @@
     {
       "institution": "University of Arizona Honors College",
       "location": "Tucson, AZ",
-      "area": "Hydrology & Atmospheric Sciences; Applied Physics (Minor in Mathematics)",
+      "area": "Dual Degree in Hydrology & Atmospheric Sciences and Applied Physics with Minor in Mathematics",
       "studyType": "B.S. with Honors",
       "startDate": "2019-08-01",
       "endDate": "2023-05-01",
@@ -45,6 +45,7 @@
       "location": "Seattle, WA",
       "startDate": "2025-07-01",
       "endDate": "2025-10-01"
+      "summary": "Advisor: Dr. Jeremy Hess"
     },
     {
       "name": "University of Washington, Department of Atmospheric and Climate Science",
@@ -52,7 +53,7 @@
       "location": "Seattle, WA",
       "startDate": "2025-01-01",
       "endDate": "2025-03-01",
-      "summary": "ATMS 101: Climate, Justice, and Energy Solutions"
+      "summary": "ATMS 101: Climate, Justice, and Energy Solutions, with Dr. Dargan Frierson"
     },
     {
       "name": "NOAA Physical Science Laboratory",
@@ -73,11 +74,18 @@
     {
       "name": "NOAA Geophysical Fluid Dynamics Laboratory",
       "position": "Intern",
-      "location": "Virtual (Princeton, NJ)",
+      "location": "Virtual - Princeton, NJ",
       "startDate": "2021-05-01",
       "endDate": "2021-08-01",
       "summary": "Advisors: Dr. Lucas Harris and Dr. Kun Gao"
-    }
+    },
+    {
+      "organization": "University Climate Change Coalition Sustainability Leadership Program",
+      "position": "Cohort Member",
+      "startDate": "2021-01-01",
+      "endDate": "2021-05-01",
+      "summary": "Advisors: Dr. Neha Gupta and Dr. Andrea Gerlak"
+    },
   ],
   "projects": [
     {
@@ -173,12 +181,6 @@
       "endDate": "2023-05-01"
     },
     {
-      "organization": "University Climate Change Coalition Sustainability Leadership Program (University of Arizona and Tucson Water)",
-      "position": "Cohort Member",
-      "startDate": "2021-01-01",
-      "endDate": "2021-05-01"
-    },
-    {
       "organization": "El Dia del Agua y La Atmósfera Conference",
       "position": "Organizing Committee Member",
       "startDate": "2022-05-01",
@@ -198,6 +200,7 @@
       "organization": "University of Washington Center for Environmental Politics",
       "position": "Fellow",
       "startDate": "2024-01-01"
+      "endDate": "2026-06-01"
     }
   ]
 }
