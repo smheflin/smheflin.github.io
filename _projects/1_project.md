@@ -1,7 +1,7 @@
 ---
 layout: page
-title: can ERA5 be used to study MCSs? 
-description: first chapter of dissertation work 
+title: Can ERA5 Be Used to Study MCSs? 
+description: First chapter of dissertation work 
 img: assets/img/Figure6_New.png
 importance: 1
 category: work
