@@ -429,9 +429,9 @@ ninja.data = [{
           description: "with background image",
           section: "Projects",handler: () => {
               window.location.href = "/projects/7_project/";
-            },},{id: "projects-",
-          title: '',
-          description: "",
+            },},{id: "projects-union-steward-with-uaw-4121",
+          title: 'union steward with UAW 4121',
+          description: "the union of Academic Student Employees, Postdocs &amp; Research Staff at the University of Washington",
           section: "Projects",handler: () => {
               window.location.href = "/projects/8_project/";
             },},{id: "projects-weather-and-climate-livestream",
