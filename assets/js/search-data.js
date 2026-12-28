@@ -424,11 +424,6 @@ ninja.data = [{
           description: "a project with no image",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
             },},{id: "projects-union-steward-with-uaw-4121",
           title: 'union steward with UAW 4121',
           description: "the union of Academic Student Employees, Postdocs &amp; Research Staff at the University of Washington",
