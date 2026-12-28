@@ -1,7 +1,7 @@
 ---
 layout: page
-title: contrasting the environmental conditions of tropical MCSs
-description: second chapter of dissertation work 
+title: Contrasting the Environmental Conditions of Tropical MCSs
+description: Second chapter of dissertation work 
 img: assets/img/Figure2.png
 importance: 2
 category: work
