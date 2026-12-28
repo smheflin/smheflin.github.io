@@ -19,4 +19,5 @@ __Experience__
 
 I have actively sought out two teaching focused courses (CENV 555 and BIOL 505) during my time in graduate school at the University of Washington, and have the following experience: 
 - Predoctoral Instructor, ATMS 493: Pacific Northwest Climate Change Impacts (Winter 2027) 
-- Graduate Teaching Assistant, ATMS 100: Climate, Justice, and Energy Solutions (Winter 2025) 
+- Graduate Teaching Assistant, ATMS 100: Climate, Justice, and Energy Solutions (Winter 2025)
+- Volunteer, Atmospheric and Climate Science K-12 Outreach (2023 - 2025) 
