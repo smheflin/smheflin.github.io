@@ -5,7 +5,7 @@ description: the union of Academic Student Employees, Postdocs & Research Staff 
 redirect: https://uaw4121.org/
 img: assets/img/UAW_REGION_6.jpg
 importance: 3
-category: organizing
+category: service
 ---
 Every project has a beautiful feature showcase page.
 It's easy to include images in a flexible 3-column grid format.
