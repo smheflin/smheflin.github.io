@@ -5,7 +5,7 @@ permalink: /projects/
 description: Last updated December 2026. 
 nav: true
 nav_order: 3
-display_categories: [work, service]
+display_categories: [work, service, previous work]
 horizontal: false
 ---
 
