@@ -12,7 +12,6 @@ This project has been published {% cite heflin2024x %} and was conducted as part
 
 The amount and density of snowpack from western Colorado winter storms have significant impacts on water resources in the Upper Colorado River basin. Snowpack characteristics are affected by small-scale differences in how snow forms in the atmosphere. These differences are hard to study in the complex terrain of the Rockies, but data from the SPLASH and SAIL field campaigns allows us to investigate how snow crystal formation and mountain-driven wind patterns affect snow near the surface. Our study finds that snow crystal growth varies over small space and time scales and is likely controlled by the terrain beneath a given location and resultant local wind patterns. These results imply that predicting snowpack in the Rockies requires properly representing local wind patterns and crystal growth processes in models.
 
-</div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/disdrometer.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
@@ -23,7 +22,6 @@ The amount and density of snowpack from western Colorado winter storms have sign
 </div>
 
 
-</div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/reflectivity.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
