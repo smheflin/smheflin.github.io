@@ -395,17 +395,17 @@ ninja.data = [{
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
           section: "News",},{id: "projects-can-era5-be-used-to-study-mcss",
-          title: 'can ERA5 be used to study MCSs?',
-          description: "first chapter of dissertation work",
+          title: 'Can ERA5 Be Used to Study MCSs?',
+          description: "First chapter of dissertation work",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-contrasting-the-environmental-conditions-of-tropical-mcss",
-          title: 'contrasting the environmental conditions of tropical MCSs',
-          description: "second chapter of dissertation work",
+          title: 'Contrasting the Environmental Conditions of Tropical MCSs',
+          description: "Second chapter of dissertation work",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
             },},{id: "projects-pnw-mcs-case-study",
-          title: 'pnw MCS case study',
+          title: 'PNW MCS Case Study',
           description: "side project",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
