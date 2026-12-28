@@ -396,16 +396,16 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-can-era5-be-used-to-study-mcss",
           title: 'Can ERA5 Be Used to Study MCSs?',
-          description: "first chapter of dissertation work",
+          description: "First chapter of dissertation work",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-contrasting-the-environmental-conditions-of-tropical-mcss",
-          title: 'Contrasting the Environmental Conditions of Tropical MCSs',
+          title: 'contrasting the environmental conditions of tropical MCSs',
           description: "second chapter of dissertation work",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
             },},{id: "projects-pnw-mcs-case-study",
-          title: 'PNW MCS Case Study',
+          title: 'pnw MCS case study',
           description: "side project",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
@@ -415,7 +415,7 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project/";
             },},{id: "projects-radar-and-surface-based-observations-of-cold-season-precipitation",
-          title: 'Radar and Surface-based Observations of Cold-season Precipitation',
+          title: 'radar and surface-based observations of cold-season precipitation',
           description: "undergraduate internship at NOAA PSL",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project/";
