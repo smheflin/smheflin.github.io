@@ -10,6 +10,7 @@ related_publications: true
 This project has been published {% cite heflin2026can %} and relies heavily on tools found in [PyFLEXTRKR](https://github.com/FlexTRKR/PyFLEXTRKR). 
 
 __Motivation__
+
 To gain more clarity on mesoscale convective system behavior, especially in the tropics, and how it may be altered by climate change and variability, analysis of MCS properties over long time periods is necessary. While observational MCS tracking datasets, such as Feng et al. 2021a, provide a relatively complete approach to understand the global distribution of MCSs, they only cover roughly a 20-year period. The limited 20-year IMERG data record hinders the detection of long-term anthropogenic trends, as internal variability may significantly influence observed changes over such a relatively short period. This drawback, even in one of the most widely used satellite precipitation products such as IMERG, limits the scientific community’s ability to fully characterize MCS behavior and improve understanding of both historic and future MCS climatology.
 
 Given these limitations, it is important to assess how well other data products, such as high-resolution reanalyses available over a much longer period, can represent these storms. This availability of reanalysis products is due to the combined use of observations and models, which increases temporal consistency, and allows for fewer data issues than often seen in satellite products. The use of reanalysis to generate a climatology of MCSs and examine their variability and changes and their connections to the large-scale environments could help extend the scientific community’s understanding of long-term MCS behavior. The European Centre for Medium Range Weather Forecast ﬁfth generation reanalysis product (ERA5) is a widely used reanalysis product with high spatiotemporal resolution and thus is our choice for this study.
@@ -23,6 +24,7 @@ __Research Questions__
 3. How do key metrics of MCS climatology (MCS storm-level statistics, spatial distribution, diurnal cycle and propagation) compare between observations and ERA5?
 
 __Results__
+
 The key results from this study were:
  - ERA5 captures some aspects of the geographical, diurnal, and seasonal MCS climatologies derived from satellite observations. ERA5 can generally be a useful tool for diagnosing convective cold cloud shield climatology and the diurnal cycle of convective clouds, especially in areas or for time frames where observational products may have retrieval issues. 
   
