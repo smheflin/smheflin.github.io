@@ -1,8 +1,8 @@
 ---
 layout: page
-title: project 2
-description: a project with a background image and giscus comments
-img: assets/img/3.jpg
+title: contrasting the environmental conditions of tropical MCSs
+description: second chapter of dissertation work 
+img: assets/img/Figure2.png
 importance: 2
 category: work
 giscus_comments: true
