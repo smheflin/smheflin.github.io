@@ -1,6 +1,6 @@
 ---
 layout: page
-title: radar and surface-based observations of cold-season precipitation
+title: Radar and Surface-based Observations of Cold-season Precipitation
 description: undergraduate internship at NOAA PSL 
 img: assets/img/reflectivity.jpg
 importance: 3
