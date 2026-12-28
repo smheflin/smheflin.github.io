@@ -44,7 +44,7 @@
       "position": "Graduate Research Assistant",
       "location": "Seattle, WA",
       "startDate": "2025-07-01",
-      "endDate": "2025-10-01"
+      "endDate": "2025-10-01",
       "summary": "Advisor: Dr. Jeremy Hess"
     },
     {
@@ -85,7 +85,7 @@
       "startDate": "2021-01-01",
       "endDate": "2021-05-01",
       "summary": "Advisors: Dr. Neha Gupta and Dr. Andrea Gerlak"
-    },
+    }
   ],
   "projects": [
     {
@@ -199,7 +199,7 @@
     {
       "organization": "University of Washington Center for Environmental Politics",
       "position": "Fellow",
-      "startDate": "2024-01-01"
+      "startDate": "2024-01-01",
       "endDate": "2026-06-01"
     }
   ]
