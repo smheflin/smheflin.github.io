@@ -1,7 +1,7 @@
 ---
 layout: page
-title: project 5
-description: a project with a background image
+title: radar and surface-based observations of cold-season precipitation
+description: undergraduate internship at NOAA PSL 
 img: assets/img/reflectivity.jpg
 importance: 3
 category: previous work
