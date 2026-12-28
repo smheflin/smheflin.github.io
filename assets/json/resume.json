@@ -83,12 +83,14 @@
     {
       "name": "Building Community and Belonging in Graduate Climate Research: Lessons from the Graduate Climate Conference (GCC)",
       "summary": "AGU25 presentation. S. Heflin, J. Rotondo, S. Gale, A. Chang, C. Draeger, F. Stemmer, C. Dean, A. Schefler, Z. Meng, A. Rajeev.",
-      "startDate": "2025-12-15"
+      "startDate": "2025-12-15",
+      "endDate": "2025-12-15",
     },
     {
       "name": "SHiELD Nested Grid Configuration Outperforms Global Uniform Configuration in Modeling Precipitation Patterns Over the Maritime Continent",
       "summary": "EPP/MSI Science and Education Forum, Tallahassee, FL. S. Heflin, K. Gao, L. Harris.",
-      "startDate": "2022-04-07"
+      "startDate": "2022-04-07",
+      "endDate": "2022-04-07",
     }
   ],
   "awards": [
