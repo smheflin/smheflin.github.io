@@ -1,8 +1,8 @@
 ---
 layout: page
-title: project 1
-description: with background image
-img: assets/img/12.jpg
+title: can ERA5 be used to study MCSs? 
+description: first chapter of dissertation work 
+img: assets/img/Figure6_New.png
 importance: 1
 category: work
 related_publications: true
